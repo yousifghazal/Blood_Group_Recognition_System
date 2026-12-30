@@ -1,0 +1,256 @@
+{
+ "cv_errors": {
+  "B_Positive_010": [
+   "SVM (RBF)",
+   "KNN",
+   "Random Forest",
+   "XGBoost",
+   "Custom CNN"
+  ],
+  "A_Positive_033": [
+   "KNN"
+  ],
+  "B_Positive_066": [
+   "Random Forest"
+  ],
+  "A_Positive_001": [
+   "MobileNetV2"
+  ],
+  "A_Positive_002": [
+   "MobileNetV2"
+  ],
+  "A_Positive_003": [
+   "MobileNetV2"
+  ]
+ },
+ "end_to_end_test_errors": {
+  "SVM (RBF)": [],
+  "KNN": [
+   [
+    "B_Positive_010",
+    "B-"
+   ]
+  ],
+  "Random Forest": [
+   [
+    "B_Positive_010",
+    "B-"
+   ]
+  ],
+  "XGBoost": [
+   [
+    "B_Positive_010",
+    "B-"
+   ]
+  ],
+  "Custom CNN": [
+   [
+    "B_Positive_010",
+    "B-"
+   ]
+  ],
+  "MobileNetV2": []
+ },
+ "known_cases": [
+  {
+   "image": "B_Positive_010",
+   "problem": "Very fine clumping",
+   "readings": {
+    "SVM (RBF)": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 0.756,
+     "uncertain": true
+    },
+    "KNN": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 1.0,
+     "uncertain": false
+    },
+    "Random Forest": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 0.935,
+     "uncertain": false
+    },
+    "XGBoost": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 0.973,
+     "uncertain": false
+    },
+    "Custom CNN": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 0.828,
+     "uncertain": true
+    },
+    "MobileNetV2": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 0.917,
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "image": "A_Positive_001",
+   "problem": "One large clump in clear reagent",
+   "readings": {
+    "SVM (RBF)": {
+     "predicted": "A+",
+     "correct": true,
+     "lowest_confidence": 0.517,
+     "uncertain": true
+    },
+    "KNN": {
+     "predicted": "A+",
+     "correct": true,
+     "lowest_confidence": 1.0,
+     "uncertain": false
+    },
+    "Random Forest": {
+     "predicted": "A+",
+     "correct": true,
+     "lowest_confidence": 0.696,
+     "uncertain": true
+    },
+    "XGBoost": {
+     "predicted": "A+",
+     "correct": true,
+     "lowest_confidence": 0.977,
+     "uncertain": false
+    },
+    "Custom CNN": {
+     "predicted": "A+",
+     "correct": true,
+     "lowest_confidence": 0.839,
+     "uncertain": true
+    },
+    "MobileNetV2": {
+     "predicted": "AB+",
+     "correct": false,
+     "lowest_confidence": 0.679,
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "image": "B_Positive_066",
+   "problem": "Swapped, unusual reagent colour",
+   "readings": {
+    "SVM (RBF)": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 0.933,
+     "uncertain": true
+    },
+    "KNN": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 1.0,
+     "uncertain": true
+    },
+    "Random Forest": {
+     "predicted": "B-",
+     "correct": false,
+     "lowest_confidence": 0.671,
+     "uncertain": true
+    },
+    "XGBoost": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 0.667,
+     "uncertain": true
+    },
+    "Custom CNN": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 0.928,
+     "uncertain": true
+    },
+    "MobileNetV2": {
+     "predicted": "B+",
+     "correct": true,
+     "lowest_confidence": 0.893,
+     "uncertain": true
+    }
+   }
+  }
+ ],
+ "cv_error_details": {
+  "B_Positive_010": {
+   "SVM (RBF)": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 0.756,
+    "uncertain": true
+   },
+   "KNN": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 1.0,
+    "uncertain": false
+   },
+   "Random Forest": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 0.935,
+    "uncertain": false
+   },
+   "XGBoost": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 0.973,
+    "uncertain": false
+   },
+   "Custom CNN": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 0.828,
+    "uncertain": true
+   }
+  },
+  "A_Positive_033": {
+   "KNN": {
+    "predicted": "A-",
+    "correct": false,
+    "lowest_confidence": 0.6,
+    "uncertain": true
+   }
+  },
+  "B_Positive_066": {
+   "Random Forest": {
+    "predicted": "B-",
+    "correct": false,
+    "lowest_confidence": 0.671,
+    "uncertain": true
+   }
+  },
+  "A_Positive_001": {
+   "MobileNetV2": {
+    "predicted": "AB+",
+    "correct": false,
+    "lowest_confidence": 0.679,
+    "uncertain": true
+   }
+  },
+  "A_Positive_002": {
+   "MobileNetV2": {
+    "predicted": "AB+",
+    "correct": false,
+    "lowest_confidence": 0.697,
+    "uncertain": true
+   }
+  },
+  "A_Positive_003": {
+   "MobileNetV2": {
+    "predicted": "AB+",
+    "correct": false,
+    "lowest_confidence": 0.733,
+    "uncertain": true
+   }
+  }
+ }
+}

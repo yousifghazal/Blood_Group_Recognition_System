@@ -1,0 +1,20 @@
+{
+ "default_model": "SVM (RBF)",
+ "selected_by": "grouped 5-fold CV accuracy, then macro F1",
+ "ranking": [
+  "SVM (RBF)",
+  "XGBoost",
+  "Custom CNN",
+  "KNN",
+  "Random Forest",
+  "MobileNetV2"
+ ],
+ "checkers": {
+  "SVM (RBF)": "Custom CNN",
+  "KNN": "Custom CNN",
+  "Random Forest": "Custom CNN",
+  "XGBoost": "Custom CNN",
+  "Custom CNN": "SVM (RBF)",
+  "MobileNetV2": "SVM (RBF)"
+ }
+}

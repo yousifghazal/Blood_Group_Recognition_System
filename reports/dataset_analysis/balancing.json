@@ -1,0 +1,256 @@
+{
+ "n_train": 8000,
+ "per_class": 1000,
+ "n_wells": 24000,
+ "n_real_train_photos": 349,
+ "wells": [
+  {
+   "stratum": "Anti-A smooth",
+   "stage": "Before",
+   "n": 217
+  },
+  {
+   "stratum": "Anti-A smooth",
+   "stage": "After",
+   "n": 4000
+  },
+  {
+   "stratum": "Anti-A clumped",
+   "stage": "Before",
+   "n": 132
+  },
+  {
+   "stratum": "Anti-A clumped",
+   "stage": "After",
+   "n": 4000
+  },
+  {
+   "stratum": "Anti-B smooth",
+   "stage": "Before",
+   "n": 218
+  },
+  {
+   "stratum": "Anti-B smooth",
+   "stage": "After",
+   "n": 4000
+  },
+  {
+   "stratum": "Anti-B clumped",
+   "stage": "Before",
+   "n": 131
+  },
+  {
+   "stratum": "Anti-B clumped",
+   "stage": "After",
+   "n": 4000
+  },
+  {
+   "stratum": "Anti-D smooth",
+   "stage": "Before",
+   "n": 50
+  },
+  {
+   "stratum": "Anti-D smooth",
+   "stage": "After",
+   "n": 4000
+  },
+  {
+   "stratum": "Anti-D clumped",
+   "stage": "Before",
+   "n": 299
+  },
+  {
+   "stratum": "Anti-D clumped",
+   "stage": "After",
+   "n": 4000
+  }
+ ],
+ "slides": [
+  {
+   "group": "A+",
+   "stage": "Before",
+   "n": 73
+  },
+  {
+   "group": "A+",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "A-",
+   "stage": "Before",
+   "n": 17
+  },
+  {
+   "group": "A-",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "B+",
+   "stage": "Before",
+   "n": 89
+  },
+  {
+   "group": "B+",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "B-",
+   "stage": "Before",
+   "n": 0
+  },
+  {
+   "group": "B-",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "AB+",
+   "stage": "Before",
+   "n": 31
+  },
+  {
+   "group": "AB+",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "AB-",
+   "stage": "Before",
+   "n": 11
+  },
+  {
+   "group": "AB-",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "O+",
+   "stage": "Before",
+   "n": 106
+  },
+  {
+   "group": "O+",
+   "stage": "After",
+   "n": 1000
+  },
+  {
+   "group": "O-",
+   "stage": "Before",
+   "n": 22
+  },
+  {
+   "group": "O-",
+   "stage": "After",
+   "n": 1000
+  }
+ ],
+ "composition": [
+  {
+   "group": "A+",
+   "states": [
+    1,
+    0,
+    1
+   ],
+   "real": 73,
+   "composite": 927,
+   "source_groups_a": 34,
+   "source_groups_b": 65,
+   "source_groups_d": 98
+  },
+  {
+   "group": "A-",
+   "states": [
+    1,
+    0,
+    0
+   ],
+   "real": 17,
+   "composite": 983,
+   "source_groups_a": 34,
+   "source_groups_b": 65,
+   "source_groups_d": 8
+  },
+  {
+   "group": "B+",
+   "states": [
+    0,
+    1,
+    1
+   ],
+   "real": 89,
+   "composite": 911,
+   "source_groups_a": 72,
+   "source_groups_b": 41,
+   "source_groups_d": 98
+  },
+  {
+   "group": "B-",
+   "states": [
+    0,
+    1,
+    0
+   ],
+   "real": 0,
+   "composite": 1000,
+   "source_groups_a": 72,
+   "source_groups_b": 41,
+   "source_groups_d": 8
+  },
+  {
+   "group": "AB+",
+   "states": [
+    1,
+    1,
+    1
+   ],
+   "real": 31,
+   "composite": 969,
+   "source_groups_a": 34,
+   "source_groups_b": 41,
+   "source_groups_d": 98
+  },
+  {
+   "group": "AB-",
+   "states": [
+    1,
+    1,
+    0
+   ],
+   "real": 11,
+   "composite": 989,
+   "source_groups_a": 34,
+   "source_groups_b": 41,
+   "source_groups_d": 8
+  },
+  {
+   "group": "O+",
+   "states": [
+    0,
+    0,
+    1
+   ],
+   "real": 106,
+   "composite": 894,
+   "source_groups_a": 72,
+   "source_groups_b": 65,
+   "source_groups_d": 98
+  },
+  {
+   "group": "O-",
+   "states": [
+    0,
+    0,
+    0
+   ],
+   "real": 22,
+   "composite": 978,
+   "source_groups_a": 72,
+   "source_groups_b": 65,
+   "source_groups_d": 8
+  }
+ ]
+}

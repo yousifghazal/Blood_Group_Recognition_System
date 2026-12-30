@@ -1,0 +1,44 @@
+[
+ {
+  "strategy": "No balancing",
+  "accuracy": 0.9823008849557522,
+  "macro_f1": 0.8595363049887337,
+  "macro_recall": 0.8533141386914972,
+  "bneg_correct": 0
+ },
+ {
+  "strategy": "Class weights",
+  "accuracy": 0.9823008849557522,
+  "macro_f1": 0.8595363049887337,
+  "macro_recall": 0.8533141386914972,
+  "bneg_correct": 0
+ },
+ {
+  "strategy": "Image augmentation + oversampling",
+  "accuracy": 0.9858407079646018,
+  "macro_f1": 0.8611938069175626,
+  "macro_recall": 0.8568135873560402,
+  "bneg_correct": 0
+ },
+ {
+  "strategy": "Real-well recombination",
+  "accuracy": 0.9946902654867257,
+  "macro_f1": 0.9798466321386198,
+  "macro_recall": 0.9971062250775365,
+  "bneg_correct": 4
+ },
+ {
+  "strategy": "Well-level SVM, oversampled wells (previous version)",
+  "accuracy": 0.9982300884955753,
+  "macro_f1": 0.9856873822975518,
+  "macro_recall": 0.9991554054054054,
+  "bneg_correct": 4
+ },
+ {
+  "strategy": "Well-level SVM, 1,000 slides per class (chosen)",
+  "accuracy": 0.9982300884955753,
+  "macro_f1": 0.9856873822975518,
+  "macro_recall": 0.9991554054054054,
+  "bneg_correct": 4
+ }
+]

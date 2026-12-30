@@ -1,0 +1,132 @@
+{
+ "n_images": 565,
+ "n_slides": 180,
+ "table": [
+  {
+   "cls": "A_Positive",
+   "test": 22,
+   "train": 73,
+   "val": 27,
+   "images": 122,
+   "slides": 39,
+   "train_slides": 23,
+   "val_slides": 8,
+   "test_slides": 8
+  },
+  {
+   "cls": "A_Negative",
+   "test": 8,
+   "train": 17,
+   "val": 0,
+   "images": 25,
+   "slides": 2,
+   "train_slides": 1,
+   "val_slides": 0,
+   "test_slides": 1
+  },
+  {
+   "cls": "B_Positive",
+   "test": 29,
+   "train": 89,
+   "val": 30,
+   "images": 148,
+   "slides": 53,
+   "train_slides": 31,
+   "val_slides": 11,
+   "test_slides": 11
+  },
+  {
+   "cls": "B_Negative",
+   "test": 4,
+   "train": 0,
+   "val": 0,
+   "images": 4,
+   "slides": 1,
+   "train_slides": 0,
+   "val_slides": 0,
+   "test_slides": 1
+  },
+  {
+   "cls": "AB_Positive",
+   "test": 10,
+   "train": 31,
+   "val": 12,
+   "images": 53,
+   "slides": 14,
+   "train_slides": 8,
+   "val_slides": 3,
+   "test_slides": 3
+  },
+  {
+   "cls": "AB_Negative",
+   "test": 6,
+   "train": 11,
+   "val": 5,
+   "images": 22,
+   "slides": 4,
+   "train_slides": 2,
+   "val_slides": 1,
+   "test_slides": 1
+  },
+  {
+   "cls": "O_Positive",
+   "test": 28,
+   "train": 106,
+   "val": 29,
+   "images": 163,
+   "slides": 60,
+   "train_slides": 36,
+   "val_slides": 12,
+   "test_slides": 12
+  },
+  {
+   "cls": "O_Negative",
+   "test": 4,
+   "train": 22,
+   "val": 2,
+   "images": 28,
+   "slides": 7,
+   "train_slides": 5,
+   "val_slides": 1,
+   "test_slides": 1
+  }
+ ],
+ "longest_gap_within_slide_s": 86.0,
+ "shortest_gap_between_slides_s": 9.0,
+ "class_change_within_2min": 51,
+ "photos_per_slide_max": 17,
+ "bneg": [
+  {
+   "image": "B_Negative_001",
+   "time": "2026-04-17 20:51:42",
+   "slide": 47
+  },
+  {
+   "image": "B_Negative_003",
+   "time": "2026-04-17 20:51:42",
+   "slide": 47
+  },
+  {
+   "image": "B_Negative_002",
+   "time": "2026-04-17 20:51:47",
+   "slide": 47
+  },
+  {
+   "image": "B_Negative_004",
+   "time": "2026-04-17 20:51:47",
+   "slide": 47
+  }
+ ],
+ "detector": {
+  "images": 565,
+  "detected": 565,
+  "all_iou_over_50": 565,
+  "all_iou_over_75": 559,
+  "mean_iou": {
+   "Anti-A": 0.9334,
+   "Anti-B": 0.9398,
+   "Anti-D": 0.9459
+  },
+  "failures": []
+ }
+}

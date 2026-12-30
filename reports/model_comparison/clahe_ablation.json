@@ -1,0 +1,10 @@
+{
+ "raw": {
+  "accuracy": 1.0,
+  "well_accuracy": 1.0
+ },
+ "CLAHE": {
+  "accuracy": 1.0,
+  "well_accuracy": 1.0
+ }
+}

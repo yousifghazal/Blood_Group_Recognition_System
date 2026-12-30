@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#E11D48"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+font = "Inter, 'Segoe UI', sans-serif"
+
+[server]
+showEmailPrompt = false
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
